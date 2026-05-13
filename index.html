@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basket MVP</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f3f4f6;
+      color:#111827;
+    }
+
+    header{
+      background:#111827;
+      color:white;
+      text-align:center;
+      padding:30px;
+    }
+
+    header h1{
+      font-size:42px;
+      margin-bottom:10px;
+    }
+
+    header p{
+      color:#d1d5db;
+      font-size:18px;
+    }
+
+    nav{
+      background:#ea580c;
+      padding:15px;
+      text-align:center;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 20px;
+      font-weight:bold;
+    }
+
+    nav a:hover{
+      color:#111827;
+    }
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:40px auto;
+    }
+
+    .titre{
+      text-align:center;
+      margin-bottom:40px;
+    }
+
+    .titre h2{
+      font-size:36px;
+    }
+
+    .categories{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:white;
+      border-radius:15px;
+      overflow:hidden;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+    }
+
+    .card img{
+      width:100%;
+      height:250px;
+      object-fit:cover;
+    }
+
+    .content{
+      padding:25px;
+      text-align:center;
+    }
+
+    .content h3{
+      color:#ea580c;
+      margin-bottom:15px;
+      font-size:28px;
+    }
+
+    .content p{
+      line-height:1.6;
+      margin-bottom:20px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:12px 20px;
+      background:#111827;
+      color:white;
+      text-decoration:none;
+      border-radius:8px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#ea580c;
+    }
+
+    footer{
+      background:#111827;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:50px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Basket MVP</h1>
+    <p>Découvre les fondamentaux du basketball</p>
+  </header>
+
+  <nav>
+    <a href="#">Accueil</a>
+    <a href="#">Drible</a>
+    <a href="#">Shoot</a>
+    <a href="#">Finition</a>
+  </nav>
+
+  <section class="container">
+
+    <div class="titre">
+      <h2>Les 3 Catégories Principales</h2>
+    </div>
+
+    <div class="categories">
+
+      <!-- DRIBLE -->
+      <div class="card">
+        <img 
+        src="https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1000" 
+        alt="Joueur qui drible">
+
+        <div class="content">
+          <h3>Le Drible</h3>
+
+          <p>
+            Le drible permet de contrôler le ballon et de dépasser les défenseurs.
+            Les meilleurs meneurs utilisent des crossovers rapides et une excellente vitesse.
+          </p>
+
+          <a href="drible.html" class="btn">
+            Découvrir
+          </a>
+        </div>
+      </div>
+
+      <!-- SHOOT -->
+      <div class="card">
+        <img 
+        src="https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=1000" 
+        alt="Joueur qui tire">
+
+        <div class="content">
+          <h3>Le Shoot</h3>
+
+          <p>
+            Le shoot est l’arme principale pour marquer des points.
+            Il demande précision, équilibre et concentration.
+          </p>
+
+          <a href="shoot.html" class="btn">
+            Découvrir
+          </a>
+        </div>
+      </div>
+
+      <!-- FINITION -->
+      <div class="card">
+        <img 
+        src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?q=80&w=1000" 
+        alt="Joueur qui dunk">
+
+        <div class="content">
+          <h3>La Finition</h3>
+
+          <p>
+            La finition représente les actions proches du panier :
+            layups, dunks et mouvements puissants pour conclure l’attaque.
+          </p>
+
+          <a href="finition.html" class="btn">
+            Découvrir
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <footer>
+    <p>© 2026 Basket MVP</p>
+  </footer>
+
+</body>
+</html>
